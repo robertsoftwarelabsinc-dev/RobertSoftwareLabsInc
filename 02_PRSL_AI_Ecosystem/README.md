@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="../assets/branding/prsl-ai-official-emblem.jpg" alt="Official PRSL-AI Ecosystem emblem: original metallic emerald monogram inside a circular shield" width="320" />
+</p>
+
+<p align="center">
   <img src="../assets/branding/prsl-ai-ecosystem-banner.svg" alt="PRSL-AI Ecosystem — Intelligence, Privacy, Accessibility" width="100%" />
 </p>
 
@@ -11,13 +15,19 @@ The **PRSL-AI Ecosystem** is the platform and architectural foundation for a con
 
 This section describes the ecosystem at a public, conceptual and architectural level. It is not a substitute for private implementation repositories or confidential technical specifications.
 
+## Official brand emblem
+
+The image above is the official PRSL-AI emblem supplied as the source artwork. Its monogram, shield geometry, metallic treatment, circular illumination, proportions, and lettering are part of the master identity.
+
+**The emblem must be used as supplied.** Do not replace its central monogram with a generic letter, AI glyph, shield, or decorative geometric mark. Supporting banners and diagrams must remain visually subordinate to the official emblem.
+
 ## Identity and visual direction
 
 PRSL-AI uses the institutional visual language of Robert Software Labs: **Obsidian black, forest green, emerald accents, and silver typography**. Its presentation is more expressive than the corporate identity while retaining the same visual foundations.
 
-The visual system is intended to communicate intelligence, privacy, accessibility, modularity, and responsible innovation. The banner is a supporting graphic; it is not a replacement for the official PRSL emblem.
+The visual system is intended to communicate intelligence, privacy, accessibility, modularity, and responsible innovation.
 
-See the repository's [Brand Guidelines](../BRAND_GUIDELINES.md) for color tokens, typography, accessibility, and usage rules.
+See the repository's [Brand Guidelines](../BRAND_GUIDELINES.md) for color tokens, typography, accessibility, and logo handling rules.
 
 ## Documentation
 

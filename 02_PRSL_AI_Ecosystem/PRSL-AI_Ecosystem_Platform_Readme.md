@@ -3,7 +3,11 @@
 **Foundational platform and architectural overview**
 
 <p align="center">
-  <img src="../assets/branding/prsl-ai-ecosystem-banner.svg" alt="PRSL-AI Ecosystem visual identity" width="100%" />
+  <img src="../assets/branding/prsl-ai-official-emblem.jpg" alt="Official PRSL-AI Ecosystem emblem" width="240" />
+</p>
+
+<p align="center">
+  <img src="../assets/branding/prsl-ai-ecosystem-banner.svg" alt="PRSL-AI Ecosystem supporting banner" width="100%" />
 </p>
 
 ## 1. Overview
@@ -13,6 +17,8 @@ The PRSL-AI Ecosystem Platform is the technological foundation intended to conne
 The platform is documented as an evolving architecture. This overview records public architectural direction without exposing private source code, credentials, deployment details, or confidential implementation specifications.
 
 ## 2. Brand and presentation
+
+The official PRSL-AI emblem is the master identity artwork stored at [assets/branding/prsl-ai-official-emblem.jpg](../assets/branding/prsl-ai-official-emblem.jpg). Its monogram and shield must not be approximated or replaced. The horizontal SVG is a supporting typographic banner and intentionally contains no substitute monogram.
 
 PRSL-AI follows the Robert Software Labs institutional visual foundation: Obsidian black, forest green, emerald accents, and silver/soft-white typography. Its ecosystem materials may use more prominent emerald accents and restrained geometric network motifs.
 

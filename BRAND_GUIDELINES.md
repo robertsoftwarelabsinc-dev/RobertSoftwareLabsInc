@@ -1,7 +1,7 @@
 # Brand Guidelines — Robert Software Labs & PRSL-AI
 
-**Version:** 1.0  
-**Status:** Initial public visual direction  
+**Version:** 1.1  
+**Status:** Updated public visual direction  
 **Scope:** Robert Software Labs corporate identity and PRSL-AI Ecosystem  
 **Relationship to iRiel:** iRiel retains its own product identity and Orb Glass visual language. This guide does not redefine it.
 
@@ -55,16 +55,21 @@ Preferred family: **Inter** or a metrically compatible sans-serif.
 - Technical identifiers and code: platform monospace.
 - Avoid long all-caps paragraphs and widely tracked body text.
 
-## 5. Logo and symbol handling
+## 5. Official PRSL-AI emblem
 
-The existing PRSL emblem remains the source identity. The SVG banners in `assets/branding/` are supporting compositions, not replacements for the master logo.
+The official PRSL-AI emblem is the original artwork supplied by the brand owner and stored at:
 
-Until approved master vector artwork is added:
-- Do not redraw, distort, crop, or approximate the official emblem.
-- Do not treat decorative geometric motifs in banners as the official logo.
-- Prefer the supplied original artwork for logo use.
-- Maintain clear space and sufficient contrast.
-- Use a monochrome version only when the original artwork cannot reproduce clearly.
+`assets/branding/prsl-ai-official-emblem.jpg`
+
+This master artwork contains the approved geometric monogram, shield, metallic emerald treatment, circular illumination, and PRSL-AI Ecosystem lettering. The supplied artwork—not a newly invented approximation—is the authoritative visual reference.
+
+Mandatory rules:
+- Preserve the emblem's monogram, geometry, proportions, colors, lettering, and overall composition.
+- Do not replace the monogram with a generic letter (including an A), AI glyph, generic shield, or unrelated geometric symbol.
+- Do not redraw, distort, crop, recolor, or add effects to the master artwork.
+- Use the supplied image for GitHub documentation and public PRSL-AI identity placements.
+- Supporting banners may use typography, abstract geometry, and restrained circuit/network motifs, but must not introduce a competing symbol that could be mistaken for the official emblem.
+- A future vector master may be produced only by faithfully tracing the supplied original artwork and receiving explicit approval.
 
 ## 6. Imagery and graphic language
 
@@ -78,7 +83,9 @@ Avoid:
 
 ## 7. GitHub documentation conventions
 
-- Use one relevant banner at the top of a major README, not on every nested page.
+- Use the official emblem at the top of the main PRSL-AI README.
+- Use one relevant supporting banner on major pages, not on every nested page.
+- Supporting banners must never imitate or replace the master emblem.
 - Keep headings descriptive and navigation predictable.
 - Use badges only for meaningful repository metadata; do not invent build, release, or security status.
 - Use tables for compact comparisons and Mermaid for architecture.
