@@ -2,13 +2,23 @@
 
 **Foundational platform and architectural overview**
 
+<p align="center">
+  <img src="../assets/branding/prsl-ai-ecosystem-banner.svg" alt="PRSL-AI Ecosystem visual identity" width="100%" />
+</p>
+
 ## 1. Overview
 
 The PRSL-AI Ecosystem Platform is the technological foundation intended to connect intelligent capabilities, services, applications, and device experiences across the ecosystem.
 
 The platform is documented as an evolving architecture. This overview records public architectural direction without exposing private source code, credentials, deployment details, or confidential implementation specifications.
 
-## 2. Architectural objectives
+## 2. Brand and presentation
+
+PRSL-AI follows the Robert Software Labs institutional visual foundation: Obsidian black, forest green, emerald accents, and silver/soft-white typography. Its ecosystem materials may use more prominent emerald accents and restrained geometric network motifs.
+
+The visual identity does not imply implementation status, certification, or technical guarantees. See [Brand Guidelines](../BRAND_GUIDELINES.md).
+
+## 3. Architectural objectives
 
 - Provide shared foundations for intelligent services and connected experiences.
 - Support modular components with explicit responsibilities and interfaces.
@@ -17,7 +27,7 @@ The platform is documented as an evolving architecture. This overview records pu
 - Allow remote capabilities where required, with clear privacy and security boundaries.
 - Support accessibility, resilience, maintainability, and responsible evolution.
 
-## 3. Ecosystem components
+## 4. Ecosystem components
 
 ### iRiel AI — Orchestrator
 
@@ -41,7 +51,7 @@ The canonical entity identifier confirmed for this architecture is:
 
 This identifier must be preserved exactly. It is a canonical entity identifier, not an email address. Other identifiers must not be renamed or expanded without an explicit architecture decision.
 
-## 4. Presence Mode and model execution
+## 5. Presence Mode and model execution
 
 Presence Mode is designed around local/on-device language models. Its intended direction is to make local intelligence a first-class part of the personal experience.
 
@@ -49,7 +59,7 @@ Where web search is needed, the intended flow is to retrieve external informatio
 
 Actual model availability, fallback behavior, supported devices, and execution guarantees must be documented against verified implementations before being presented as released capabilities.
 
-## 5. Experience and interface direction
+## 6. Experience and interface direction
 
 The public experience direction emphasizes a minimal interface connecting **iRiel** and **iSpace**. The interface should prioritize clarity, continuity, and low interaction overhead.
 
@@ -57,7 +67,7 @@ The public experience direction emphasizes a minimal interface connecting **iRie
 
 Orb Glass is a visual concept with static outer geometry. Motion is limited to the internal luminous band; the outer geometry is not intended to deform or animate. This is a design constraint, not a statement that a production implementation already exists.
 
-## 6. Trust boundaries and security
+## 7. Trust boundaries and security
 
 The platform should use explicit trust boundaries between:
 - User and device.
@@ -68,11 +78,11 @@ The platform should use explicit trust boundaries between:
 
 Security-sensitive operations require authentication, authorization, least privilege, secure transport, appropriate storage protection, and auditable behavior. Public documentation intentionally omits secrets, private endpoints, keys, and exploitable operational details.
 
-## 7. Privacy and data handling
+## 8. Privacy and data handling
 
 The architectural direction favors data minimization, local processing where practical, purpose limitation, transparent permissions, and user control. Each product must document its own data flows, retention, synchronization, and deletion behavior before release.
 
-## 8. Lifecycle and implementation status
+## 9. Lifecycle and implementation status
 
 Architecture documents describe intended behavior. They do not establish that a capability is implemented, tested, deployed, or generally available.
 
@@ -85,10 +95,10 @@ Use these labels consistently:
 - **Verified:** the implementation has passed defined tests.
 - **Released:** available to its intended users.
 
-## 9. Change control
+## 10. Change control
 
 Changes to canonical identifiers, component responsibilities, trust boundaries, or cross-product contracts require explicit review and documentation. Existing confirmed identifiers and decisions must be preserved unless formally superseded.
 
-## 10. Scope of this document
+## 11. Scope of this document
 
 This document is a public foundation. Detailed protocols, source code, internal diagrams, deployment topology, threat models, credentials, and unreleased specifications belong in their appropriate controlled repositories.
