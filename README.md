@@ -1,14 +1,19 @@
-# Robert Software Labs, Inc.
+<!-- Brand header -->
+<p align="center">
+  <img src="assets/branding/robert-software-labs-banner.svg" alt="Robert Software Labs — Engineering, Research, Innovation" width="100%" />
+</p>
 
-**Technology. Intelligence. Human Purpose.**
+<h1 align="center">Robert Software Labs, Inc.</h1>
+<p align="center"><strong>Technology with purpose. Intelligence with responsibility.</strong></p>
+<p align="center">Engineering · Research · Innovation</p>
+
+---
 
 Welcome to the official public documentation repository of **Robert Software Labs, Inc.**
 
 This repository is the public reference for the company's institutional identity, technology direction, ecosystem architecture, products, and engineering principles. It documents the **PRSL-AI Ecosystem** and the iRiel product family at a public, non-confidential level.
 
 Our work explores intelligent, interconnected, privacy-conscious technology designed around people, their devices, and their digital experiences.
-
----
 
 ## About the company
 
@@ -66,11 +71,10 @@ It is documented separately and should not be confused with the company or its p
 | [07 — Engineering Standards](07_Engineering_Standards/README.md) | Engineering quality and development expectations |
 | [08 — Governance](08_Governance/README.md) | Documentation governance and change management |
 
-### Foundational architecture document
+### Brand identity
 
-[PRSL-AI Ecosystem Platform — Readme](02_PRSL_AI_Ecosystem/PRSL-AI_Ecosystem_Platform_Readme.md)
-
----
+- [Brand Guidelines](BRAND_GUIDELINES.md) — corporate and PRSL-AI visual system, colors, typography, accessibility, and usage rules.
+- [PRSL-AI Ecosystem Platform](02_PRSL_AI_Ecosystem/PRSL-AI_Ecosystem_Platform_Readme.md) — foundational architecture.
 
 ## Principles
 
@@ -100,6 +104,4 @@ See [LICENSE](LICENSE) for the applicable terms.
 
 ---
 
-**Official public documentation:** [RobertSoftwareLabsInc](https://github.com/robertsoftwarelabsinc-dev/RobertSoftwareLabsInc)
-
-*Technology with purpose. Intelligence with responsibility.*
+<p align="center"><sub>Technology with purpose. Intelligence with responsibility.</sub></p>
