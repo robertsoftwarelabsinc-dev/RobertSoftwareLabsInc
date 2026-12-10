@@ -1,8 +1,23 @@
-# 02 — PRSL-AI Ecosystem
+<p align="center">
+  <img src="../assets/branding/prsl-ai-ecosystem-banner.svg" alt="PRSL-AI Ecosystem — Intelligence, Privacy, Accessibility" width="100%" />
+</p>
+
+<h1 align="center">PRSL-AI Ecosystem</h1>
+<p align="center"><strong>Privacy by Default · On-Device First · Modular by Design</strong></p>
+
+---
 
 The **PRSL-AI Ecosystem** is the platform and architectural foundation for a connected family of intelligent services, applications, and experiences.
 
 This section describes the ecosystem at a public, conceptual and architectural level. It is not a substitute for private implementation repositories or confidential technical specifications.
+
+## Identity and visual direction
+
+PRSL-AI uses the institutional visual language of Robert Software Labs: **Obsidian black, forest green, emerald accents, and silver typography**. Its presentation is more expressive than the corporate identity while retaining the same visual foundations.
+
+The visual system is intended to communicate intelligence, privacy, accessibility, modularity, and responsible innovation. The banner is a supporting graphic; it is not a replacement for the official PRSL emblem.
+
+See the repository's [Brand Guidelines](../BRAND_GUIDELINES.md) for color tokens, typography, accessibility, and usage rules.
 
 ## Documentation
 
