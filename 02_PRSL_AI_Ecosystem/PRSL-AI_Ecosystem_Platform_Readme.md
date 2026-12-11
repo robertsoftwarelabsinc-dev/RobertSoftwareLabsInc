@@ -49,6 +49,16 @@ The Router and Orchestrator are complementary, not interchangeable:
 - The Orchestrator coordinates the overall task and experience.
 - The Router handles the routing decision or delivery across eligible components.
 
+### Functional domains
+
+The platform's shared capabilities are organized into five cooperating domains: **Identity, Security, Context, Memory, and Feedback**. They are architectural responsibilities, not separate products by default.
+
+At a high level, a request is associated with an identity, evaluated against security policy, enriched with task-relevant context, and supplied with authorized memory when appropriate. The Orchestrator coordinates the work; the Router directs eligible calls to participating capabilities. Permitted feedback may then support governed evaluation, while memory is updated only through authorized retention flows.
+
+Security remains active across relevant boundaries rather than acting as a single preliminary check. Context is scoped to the current task; Memory handles deliberate persistence; Feedback does not automatically authorize model training or unrelated reuse.
+
+See [PRSL-AI Functional Domains — public specification](PRSL-AI_Domains_Architecture.md) for the detailed domain responsibilities, execution lifecycle, privacy boundaries, and status qualifications.
+
 ### Entity model
 
 The canonical entity identifier confirmed for this architecture is:
@@ -56,6 +66,8 @@ The canonical entity identifier confirmed for this architecture is:
 `iriel.ai.entity`
 
 This identifier must be preserved exactly. It is a canonical entity identifier, not an email address. Other identifiers must not be renamed or expanded without an explicit architecture decision.
+
+The iRiel continuity namespace `@iriel` is documented separately in the [Functional Domains specification](PRSL-AI_Domains_Architecture.md#the-iriel-canonical-continuity-identifier). It is not an email address and must not be conflated with `iriel.ai.entity`.
 
 ## 5. Presence Mode and model execution
 
