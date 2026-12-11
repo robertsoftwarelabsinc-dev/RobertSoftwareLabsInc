@@ -63,6 +63,12 @@ These are platform capabilities, not separate products or automatically separate
 
 See [PRSL-AI Functional Domains](PRSL-AI_Domains_Architecture.md) for the public execution lifecycle, domain responsibilities, boundaries, and relationship to iRiel AI.
 
+## Relationship to Build Intelligence
+
+**PRSL-AI Build Intelligence** is specified as an independent creative software engineering product and a shared capability provider for authorized ecosystem consumers, including `agent.prsl.ai` and `iriel.ai`. Consumers retain their own product identities, user experiences, orchestration responsibilities, and authorization boundaries; they access reusable engineering capabilities through explicit contracts rather than duplicating internal engines.
+
+See the [PRSL-AI Build Intelligence Foundational Architecture & Technical Specification](../05_Technology_and_Innovation/PRSL-AI_Build_Intelligence_Foundational_Architecture_v0.1.0.md). This is a proposed architecture specification, not evidence that the product or integrations are already implemented.
+
 ## Relationship to iRiel
 
 iRiel AI is the primary personal intelligence environment and acts as the ecosystem's Orchestrator. Maestro Resonance is a transversal Router concept within the PRSL-AI Ecosystem. These responsibilities are distinct: orchestration coordinates the experience and tasks, while routing directs requests or events to appropriate capabilities.

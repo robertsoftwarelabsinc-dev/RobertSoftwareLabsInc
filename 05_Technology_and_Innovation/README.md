@@ -24,6 +24,10 @@ Minimal, understandable interfaces that reduce friction while preserving user aw
 
 Long-term thinking across software maintenance, device lifecycles, energy use, accessibility, and responsible resource consumption.
 
+## Product architecture specifications
+
+- [PRSL-AI Build Intelligence — Foundational Architecture & Technical Specification](PRSL-AI_Build_Intelligence_Foundational_Architecture_v0.1.0.md)
+
 ## Research discipline
 
 Public claims should distinguish research questions, design hypotheses, prototypes, validated results, and released capabilities. Performance, privacy, security, and sustainability claims require evidence appropriate to the claim.
