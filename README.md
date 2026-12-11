@@ -1,54 +1,56 @@
-<!-- Brand header -->
-<p align="center">
-  <img src="assets/branding/robert-software-labs-banner.svg" alt="Robert Software Labs — Engineering, Research, Innovation" width="100%" />
-</p>
+<div align="center">
 
-<h1 align="center">Robert Software Labs, Inc.</h1>
-<p align="center"><strong>Technology with purpose. Intelligence with responsibility.</strong></p>
-<p align="center">Engineering · Research · Innovation</p>
+<img src="assets/branding/robert-software-labs-hero-v2.svg" alt="Robert Software Labs — Engineering, Research, Innovation" width="100%" />
+
+<br />
+
+# Robert Software Labs, Inc.
+
+### Technology with purpose. Intelligence with responsibility.
+
+**Engineering · Research · Innovation**
+
+</div>
 
 ---
 
+<div align="center">
+
+| PRIVACY | ACCESSIBILITY | RESPONSIBLE INNOVATION |
+|:---:|:---:|:---:|
+| Privacy-conscious by design | Inclusive experiences | Human-centered engineering |
+
+</div>
+
+## Welcome
+
 Welcome to the official public documentation repository of **Robert Software Labs, Inc.**
 
-This repository is the public reference for the company's institutional identity, technology direction, ecosystem architecture, products, and engineering principles. It documents the **PRSL-AI Ecosystem** and the iRiel product family at a public, non-confidential level.
+This repository is the public reference for the company's institutional identity, technology direction, ecosystem architecture, products, and engineering principles. It documents the **PRSL-AI Ecosystem** and the **iRiel** product family at a public, non-confidential level.
 
 Our work explores intelligent, interconnected, privacy-conscious technology designed around people, their devices, and their digital experiences.
 
-## About the company
+## Our ecosystem
 
-Robert Software Labs, Inc. is a technology company focused on intelligent software ecosystems, AI-driven experiences, and interconnected digital environments.
+<div align="center">
 
-Our work is guided by purposeful innovation, privacy, accessibility, inclusion, responsible engineering, and long-term technological sustainability.
+<img src="assets/branding/prsl-ai-official-emblem.jpg" alt="Official PRSL-AI Ecosystem emblem — original metallic emerald PRSL monogram" width="260" />
 
-## The ecosystem
+### PRSL-AI Ecosystem
 
-### PRSL-AI Ecosystem Platform
+**Privacy by Default · On-Device First · Modular by Design**
 
-The PRSL-AI Ecosystem Platform is the technological and architectural foundation for connected intelligent capabilities, services, applications, and experiences.
+</div>
 
-Its public architecture describes shared foundations, orchestration, routing, continuity, and privacy-conscious operation.
+The PRSL-AI Ecosystem is the technological and architectural foundation for connected intelligent capabilities, services, applications, and experiences. Its public architecture describes shared foundations, orchestration, routing, continuity, and privacy-conscious operation.
 
-### iRiel AI
+### iRiel product family
 
-**iRiel AI — Personal Intelligence Environment**
-
-iRiel AI is the primary personal intelligence environment within the ecosystem and serves as its **Orchestrator**. It is designed around personal intelligence, continuity, contextual understanding, and interaction.
-
-### iRiel Devices
-
-The iRiel Devices family explores a connected ecosystem of intelligent, privacy-first personal devices:
-
-- iRiel Phone
-- iRiel Tablet
-- iRiel Laptop
-- iRiel Workstation
-
-These devices are conceived as on-device environments, emphasizing local processing, user autonomy, privacy, and intelligent synchronization.
-
-### iApps
-
-iApps is the application family within the iRiel ecosystem. Application concepts include iPhotos, iMail, iMaps, iCalendar, and iFiles.
+| Product area | Description |
+|---|---|
+| **iRiel AI** | Personal Intelligence Environment and ecosystem orchestrator. |
+| **iRiel Devices** | A connected family of Phone, Tablet, Laptop, and Workstation concepts, emphasizing on-device environments, user autonomy, privacy, and intelligent synchronization. |
+| **iApps** | Application family within the iRiel ecosystem, including concepts such as iPhotos, iMail, iMaps, iCalendar, and iFiles. |
 
 ### iRiel Green Heart
 
@@ -58,9 +60,9 @@ It is documented separately and should not be confused with the company or its p
 
 ---
 
-## Documentation index
+## Explore the documentation
 
-| Directory | Scope |
+| Section | What you'll find |
 |---|---|
 | [01 — Company](01_Company/README.md) | Institutional identity, mission, vision, and initiatives |
 | [02 — PRSL-AI Ecosystem](02_PRSL_AI_Ecosystem/README.md) | Platform architecture and ecosystem foundations |
@@ -71,12 +73,7 @@ It is documented separately and should not be confused with the company or its p
 | [07 — Engineering Standards](07_Engineering_Standards/README.md) | Engineering quality and development expectations |
 | [08 — Governance](08_Governance/README.md) | Documentation governance and change management |
 
-### Brand identity
-
-- [Brand Guidelines](BRAND_GUIDELINES.md) — corporate and PRSL-AI visual system, colors, typography, accessibility, and usage rules.
-- [PRSL-AI Ecosystem Platform](02_PRSL_AI_Ecosystem/PRSL-AI_Ecosystem_Platform_Readme.md) — foundational architecture.
-
-## Principles
+## Our principles
 
 - **Privacy First** — respect for personal data, privacy, and user autonomy.
 - **Accessibility and Inclusion** — technology designed for diverse needs and contexts.
@@ -85,6 +82,11 @@ It is documented separately and should not be confused with the company or its p
 - **Intelligent Continuity** — coherent experiences across supported applications and devices.
 - **Sustainability** — long-term thinking across technology and product lifecycles.
 - **Responsible Innovation** — purposeful development and responsible use of AI.
+
+## Brand identity
+
+- [Brand Guidelines](BRAND_GUIDELINES.md) — corporate and PRSL-AI visual system, colors, typography, accessibility, and usage rules.
+- [PRSL-AI Ecosystem Platform](02_PRSL_AI_Ecosystem/PRSL-AI_Ecosystem_Platform_Readme.md) — foundational architecture.
 
 ## Documentation status and accuracy
 
@@ -104,4 +106,9 @@ See [LICENSE](LICENSE) for the applicable terms.
 
 ---
 
-<p align="center"><sub>Technology with purpose. Intelligence with responsibility.</sub></p>
+<div align="center">
+
+**Robert Software Labs, Inc.**  
+*Technology with purpose. Intelligence with responsibility.*
+
+</div>
