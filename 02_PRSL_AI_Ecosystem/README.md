@@ -32,6 +32,7 @@ See the repository's [Brand Guidelines](../BRAND_GUIDELINES.md) for color tokens
 ## Documentation
 
 - [PRSL-AI Ecosystem Platform — foundational architecture](PRSL-AI_Ecosystem_Platform_Readme.md)
+- [PRSL-AI Functional Domains — responsibilities and execution model](PRSL-AI_Domains_Architecture.md)
 
 ## Architectural direction
 
@@ -46,9 +47,27 @@ Its architecture is guided by:
 - **Modularity:** capabilities can evolve without requiring every component to change together.
 - **Responsible AI:** AI capabilities are designed with safety, transparency, and human oversight in mind.
 
+## Functional domains
+
+The PRSL-AI platform defines five cooperating functional domains:
+
+| Domain | Public responsibility |
+|---|---|
+| **Identity** | Resolves the user, device, application, or service identity participating in a request. |
+| **Security** | Enforces authentication, authorization, permissions, and trust boundaries. |
+| **Context** | Assembles the relevant, time-bounded information for the current task. |
+| **Memory** | Manages information intentionally retained and retrieved across interactions. |
+| **Feedback** | Captures permitted feedback and supports governed evaluation and improvement. |
+
+These are platform capabilities, not separate products or automatically separate repositories. They cooperate through explicit interfaces and remain subject to privacy, security, and user-control requirements.
+
+See [PRSL-AI Functional Domains](PRSL-AI_Domains_Architecture.md) for the public execution lifecycle, domain responsibilities, boundaries, and relationship to iRiel AI.
+
 ## Relationship to iRiel
 
 iRiel AI is the primary personal intelligence environment and acts as the ecosystem's Orchestrator. Maestro Resonance is a transversal Router concept within the PRSL-AI Ecosystem. These responsibilities are distinct: orchestration coordinates the experience and tasks, while routing directs requests or events to appropriate capabilities.
+
+The canonical iRiel identifier `@iriel` represents its identity and continuity namespace. It is not an email address. The platform overview also preserves `iriel.ai.entity` as a distinct canonical entity identifier; the two identifiers must not be conflated.
 
 ## Status language
 
