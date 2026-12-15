@@ -33,6 +33,7 @@ See the repository's [Brand Guidelines](../BRAND_GUIDELINES.md) for color tokens
 
 - [PRSL-AI Ecosystem Platform — foundational architecture](PRSL-AI_Ecosystem_Platform_Readme.md)
 - [PRSL-AI Functional Domains — responsibilities and execution model](PRSL-AI_Domains_Architecture.md)
+- [iRiel AI Organizational Intelligence and Ecosystem Relationship](IRIEL-ORGANIZATIONAL-INTELLIGENCE-RELATIONSHIP.md)
 
 ## Architectural direction
 
