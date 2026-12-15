@@ -22,9 +22,15 @@ iRiel AI and Maestro Resonance have distinct roles. iRiel AI orchestrates the ta
 
 ## Presence Mode
 
-Presence Mode is designed with local/on-device language models as a central execution path. When web research is needed, the intended architecture separates external retrieval from synthesis, with local-model synthesis where supported and appropriate.
+Presence Mode is designed as the operational foundation of iRiel and must remain independent of generative execution. It coordinates lifecycle, intent intake, context, capability discovery, and policy-aware execution. Fundamental intelligence remains available through eligible non-generative paths when Generative Capabilities are disabled.
 
-External content must be treated as untrusted data. It cannot grant permissions, change system instructions, or authorize actions.
+When web research is needed, the intended architecture separates external retrieval from local interpretation. External content is untrusted data: it cannot grant permissions, change system policy, or authorize actions.
+
+## Canonical architecture — v6.00.0
+
+The [iRiel Architecture v6.00.0](Architecture/v6.00.0/README.md) directory defines the 17 canonical architecture domains, including Zero-Cloud core operation, Smart Synchronization Technology, Software Intelligence contracts, i.F.M boundaries, Generative independence, identity, storage, runtime, and governance.
+
+These documents establish the public architecture baseline. They do not claim that every described capability is implemented, certified, or available on every device.
 
 ## Experience direction
 
