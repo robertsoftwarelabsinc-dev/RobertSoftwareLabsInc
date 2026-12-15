@@ -34,6 +34,10 @@ The interface direction is intentionally minimal and connects iRiel with iSpace.
 
 The product direction emphasizes local processing, explicit permissions, data minimization, and user control. Specific data practices and guarantees must be published only after they are verified for the relevant implementation.
 
+## Organizational knowledge and device direction
+
+See [Organizational Intelligence and Device Identity](ORGANIZATIONAL-INTELLIGENCE-AND-DEVICE-IDENTITY.md) for the canonical relationship between Robert Software Labs, Inc., the PRSL-AI Ecosystem, iRiel AI, iRiel Devices, iRiel Green Heart, and the identity namespaces. iRiel AI is intended to become the software environment for iRiel Devices; this is product direction, not a claim of released hardware or a complete operating system.
+
 ## Status
 
 This document records product and architecture direction. It does not claim that all described capabilities are implemented or released.
